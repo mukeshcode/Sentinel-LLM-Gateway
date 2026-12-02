@@ -1,7 +1,7 @@
 from pydantic import BaseModel
-from typing import Dict,List
+from typing import Dict,List,Optional
 
 class ChatModel(BaseModel):
-    model:str
+    model:Optional[str] = None
     messages:List[Dict[str,str]]
     stream:bool=False
